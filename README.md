@@ -1,6 +1,7 @@
 # Complete DevOps Roadmap 2027
 
 AI + DevOps Youtube playlist : https://youtube.com/playlist?list=PLIDhZ_VtRskjZSfaEUeNe_x3gWWl-xiwD&si=OanPa5gLr0ASjwKd
+
 All DevOps Playlists : https://www.youtube.com/@TechWorldwithSandesh/playlists
 
 A step-by-step path from zero to job-ready DevOps engineer: **10 steps in about 10 months**, studying 1-2 hours a day.
